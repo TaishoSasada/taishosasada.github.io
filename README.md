@@ -22,7 +22,9 @@ His research focuses on privacy-enhancing technologies, particularly the protect
 
 ## Publication (論文)
 
-### International Journal (国際論文誌) 6件
+### International Journal (国際論文誌) 7件
+
+- Md. Sihabul Islam, <u>Taisho Sasada</u>, Ryota Eguchi, and Michiko Inoue, "A Reliability-Aware Design with Fault-Injected Weight-Adjusting Training for Memristor-Based Neural Networks", IEEE Transactions on Emerging Topics in Computing, accepted for publication, November 2026. (Accepted)
 
 - <u>Taisho Sasada</u>, Bernard Ousmane Sané, "Delay-Allowed ORAM for Trajectory Data Collection over Untrustworthy Cloud Environment", Communications in Computer and Information Science, Vol. 3066, pp. 222–244, 2026.
 
