@@ -22,7 +22,9 @@ His research focuses on privacy-enhancing technologies, particularly the protect
 
 ## Publication (論文)
 
-### International Journal (国際論文誌) 7件
+### International Journal (国際論文誌) 8件
+
+- Md. Mahbubur Rahman, Md. Ariful Islam Arif, Md Delwar Hossain, <u>Taisho Sasada</u>, and Youki Kadobayashi, "G-Fed-El: A GAN-Based Federated Ensemble Learning Framework for Network Intrusion Detection", International Journal of Information Security, accepted for publication, December 2026. (Accepted)
 
 - Md. Sihabul Islam, <u>Taisho Sasada</u>, Ryota Eguchi, and Michiko Inoue, "A Reliability-Aware Design with Fault-Injected Weight-Adjusting Training for Memristor-Based Neural Networks", IEEE Transactions on Emerging Topics in Computing, accepted for publication, November 2026. (Accepted)
 
